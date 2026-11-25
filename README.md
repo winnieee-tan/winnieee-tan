@@ -57,7 +57,7 @@ I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Tech
 
 ### Year 1 (Foundations & Hackathon Wins)
 
-#### **[colorvision — Real-Time Colour Accessibility Tool](https://github.com/winnieee-tan/colorvision)** 🥇
+#### **[colorvision — Real-Time Colour Accessibility Tool](https://github.com/winnieee-tan/colorvision)** 
 > **Workday × CS++ Hackathon — Double Winner: Best Innovation Award & People's Choice Award**
 * **The Problem**: Over 300 million people worldwide experience colour vision deficiency (CVD), impairing data visualization and UI readability.
 * **The Solution**: Engineered an adaptive data-driven transformation pipeline tailored for **Protanopia** and **Tritanopia** that recalculates visual spectral channels to maximize contrast while preserving contextual scene information.
