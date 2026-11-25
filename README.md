@@ -1,4 +1,4 @@
-# Hi, I'm Winnie Tan 👋
+# Hi, I'm Winnie Tan 
 
 <p align="left">
   <a href="https://git.io/typing-svg">
@@ -21,43 +21,43 @@
 
 ---
 
-### 💡 Executive Summary
+### Executive Summary
 
 I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Technological University Dublin**, aspiring to build a career as a **Software Engineer** and **Data Scientist**. 
 
-* 🏆 **Proven Innovation**: Winner of both the **Best Innovation Award** and **People's Choice Award** at the *Workday × CS++ Hackathon* for engineering an assistive colour-deficiency transformation pipeline.
-* 🛠️ **Full-Spectrum Foundations**: Solid academic and project foundations spanning **Python, C, Java, JavaScript, Web Architecture, Data Pipelines**, and **Game Engine mechanics**.
-* 🌐 **Global & Multilingual**: Fluent across 5 languages (**English, Mandarin, Malay, Cantonese, Hokkien**) with demonstrated communication, student mentorship, and leadership excellence.
+* **Proven Innovation**: Winner of both the **Best Innovation Award** and **People's Choice Award** at the *Workday × CS++ Hackathon* for engineering an assistive colour-deficiency transformation pipeline.
+* **Full-Spectrum Foundations**: Solid academic and project foundations spanning **Python, C, Java, JavaScript, Web Architecture, Data Pipelines**, and **Game Engine mechanics**.
+* **Global & Multilingual**: Fluent across 5 languages (**English, Mandarin, Malay, Cantonese, Hokkien**) with demonstrated communication, student mentorship, and leadership excellence.
 
 ---
 
-## 💻 Featured Technical Projects
+## Featured Technical Projects
 
-### 📍 Year 2 (Current Academic Year — 2025/2026)
+### Year 2 (Current Academic Year — 2025/2026)
 
-#### 💶 **[International Student Expense Tracker — Human-Made Data Project](https://github.com/winnieee-tan/student-expense-tracker)**
+#### **[International Student Expense Tracker — Human-Made Data Project](https://github.com/winnieee-tan/student-expense-tracker)**
 > *Data Centric Programming (TU850) core coursework tracking 50+ real living expenses of an international student in Dublin.*
 * **Full Engineering Pipeline**: Measured and collected 52 authentic transaction records across 8 features; engineered an SQLite database (`expenses.db`) with analytical queries (`GROUP BY`, `ORDER BY`, `WHERE`, `AVG`, `COUNT`); generated 5 statistical charts in `pandas` and `matplotlib`.
 * **Interactive Tkinter Application**: Features real-time multi-criteria filtering, financial metric cards, embedded visualization viewer, and a dynamic expense-entry modal.
 * **Tech Stack**: `Python` · `SQLite3` · `pandas` · `matplotlib` · `Tkinter GUI` · `Data Engineering`
 
-#### 📈 **[Analytics for Decision Making — Laboratory Portfolio](https://github.com/winnieee-tan/analytics-for-decision-making)**
+#### **[Analytics for Decision Making — Laboratory Portfolio](https://github.com/winnieee-tan/analytics-for-decision-making)**
 > *Applied predictive modeling, supervised learning workflows, and statistical evaluation at TU Dublin.*
 * **Core Investigations**: Rule-based classification, decision tree induction, train-test splitting (70/30), confusion matrices, feature correlation ($r = 0.877$), and diagnosing accuracy paradoxes on imbalanced data.
 * **Tech Stack**: `Orange Data Mining` · `Supervised Learning` · `Decision Trees` · `Exploratory Data Analysis` · `Excel`
 
-#### 🏆 **Huawei Techarena Hackathon Project**
+#### **Huawei Techarena Hackathon Project**
 > *Competitive engineering and systems challenge hosted by Huawei.*
 * **Objective**: Tackle real-world computational efficiency and algorithmic optimization problems.
 * **Core Focus**: High-performance algorithmic thinking, data structures, and computational optimization.
 * **Tech**: `Algorithms` · `Data Structures` · `Python` · `Systems Engineering`
-* *Status*: 🚧 Finalizing implementation and technical documentation.
+* *Status*: Finalizing implementation and technical documentation.
 
 ---
 
-### 📍 Year 1 (Foundations & Hackathon Wins)
+### Year 1 (Foundations & Hackathon Wins)
 
-#### 👁️ **[colorvision — Real-Time Colour Accessibility Tool](https://github.com/winnieee-tan/colorvision)** 🥇
+#### **[colorvision — Real-Time Colour Accessibility Tool](https://github.com/winnieee-tan/colorvision)** 🥇
 > **Workday × CS++ Hackathon — Double Winner: Best Innovation Award & People's Choice Award**
 * **The Problem**: Over 300 million people worldwide experience colour vision deficiency (CVD), impairing data visualization and UI readability.
 * **The Solution**: Engineered an adaptive data-driven transformation pipeline tailored for **Protanopia** and **Tritanopia** that recalculates visual spectral channels to maximize contrast while preserving contextual scene information.
@@ -65,31 +65,31 @@ I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Tech
 * **Future Roadmap**: Designed with real-time video processing in mind for eventual deployment to **AR smart glasses** and assistive heads-up displays.
 * **Tech Stack**: `Python` · `Data Transformation Pipelines` · `Computer Vision Concepts` · `Accessible UX`
 
-#### 🌐 **Web Development 1 — Collaborative Platform (Website)**
+#### **Web Development 1 — Collaborative Platform (Website)**
 > *Full-stack responsive web application engineered in collaboration with Aaron and teammates.*
 * **Architecture**: Designed and developed responsive frontend pages with clean semantic markup, flexible grid/flexbox layouts, and dynamic DOM interaction.
 * **Engineering Standards**: Followed strict Git branching workflows, peer pull requests, and mobile-first responsive design.
 * **Tech Stack**: `HTML5` · `CSS3` · `JavaScript` · `Git & GitHub Collaboration`
 
-#### 🎨 **Creative Coding & Interactive Visuals**
+#### **Creative Coding & Interactive Visuals**
 * **[week9-godot-lab](https://github.com/winnieee-tan/week9-godot-lab)**: Interactive 2D/3D physics laboratory, state management, kinematics, and real-time audio wave synthesis using the Godot Engine and GDScript.  
   *`Godot 4` · `GDScript` · `Game Mechanics` · `Audio Synthesis`*
 * **[cc26](https://github.com/winnieee-tan/cc26)**: Procedural graphics generation, generative art, and algorithmic visual patterns built using Processing and Java.  
   *`Java` · `Processing` · `Computational Visuals`*
 
-#### 🖥️ **Computer Systems — Group Architecture & Systems Project (Group 4)**
+#### **Computer Systems — Group Architecture & Systems Project (Group 4)**
 > *Technical study and systems presentation developed for the Computer Systems module at TU Dublin.*
 * **Core Investigation**: Low-level computer architecture, hardware/software abstraction layers, memory hierarchies (L1/L2/L3 cache latency vs. throughput), and CPU instruction cycles.
 * **Deliverable & Presentation**: [**View Project Presentation on Canva**](https://canva.link/y913adhs3te67tx) · [**Explore Repository**](https://github.com/winnieee-tan/computer-systems-project)
 * **Key Topics**: `Computer Architecture` · `Systems Engineering` · `Hardware-Software Interface` · `Memory Hierarchy`
 
-#### 🌱 **[Sustainable Data Science & AI — Research Project](https://github.com/winnieee-tan/sustainable-data-science-ai)**
+#### **[Sustainable Data Science & AI — Research Project](https://github.com/winnieee-tan/sustainable-data-science-ai)**
 > *Academic research and analytical presentation developed for the Sustainable Data Science and AI module at TU Dublin.*
 * **Core Investigation**: Computational carbon accounting, Green AI vs. Red AI paradigms, energy-efficient model training, and data-driven sustainability strategies.
 * **Deliverable & Presentation**: [**View Project Presentation on Canva**](https://canva.link/azvlkl0v8wunxaf) · [**Explore Repository**](https://github.com/winnieee-tan/sustainable-data-science-ai)
 * **Key Topics**: `Green AI` · `Computational Carbon Footprint` · `Algorithmic Efficiency` · `Ethical AI`
 
-#### 📊 **[Communications — Survey Research & Presentation (Group 3)](https://github.com/winnieee-tan/communications-survey-project)**
+#### **[Communications — Survey Research & Presentation (Group 3)](https://github.com/winnieee-tan/communications-survey-project)**
 > *Empirical research study and technical presentation developed for the Communications module at TU Dublin.*
 * **Core Investigation**: Formulated survey hypothesis, gathered primary user response data using digital forms, conducted quantitative pattern analysis, and delivered a structured visual presentation.
 * **Deliverable & Presentation**: [**View Project Presentation on Canva**](https://canva.link/kpmbcqap7k1tezv) · [**Explore Repository**](https://github.com/winnieee-tan/communications-survey-project)
@@ -97,22 +97,22 @@ I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Tech
 
 ---
 
-## 🏆 Honours & Key Achievements
+## Honours & Key Achievements
 
 | Recognition / Honor | Awarding Body | Impact / Significance |
 | :--- | :--- | :--- |
-| 🥇 **Best Innovation Award** | **Workday × CS++ Hackathon** | Ranked 1st overall for [**colorvision**](https://github.com/winnieee-tan/colorvision) ([Watch Demo Videos & Deck](https://canva.link/9z9g4qodt1cffcr)). |
-| 🗳️ **People's Choice Award** | **Workday × CS++ Hackathon** | Voted community favorite project across all participating teams. |
-| 🌟 **Gold Volunteering Award** | **Technological University Dublin** | Awarded for completing **100+ hours** of student mentorship, tutoring, and community support. |
-| 👩‍💻 **Future Females in Tech** | **Workday** | Selected participant in technical leadership and industry development program. |
-| 🚀 **Empowering Female Talent** | **TrailblazHER** | Participant in tech acceleration and leadership mentorship initiative. |
-| 🌱 **Hackathon Finalist** | **Innovate4Sustainability** | Designed collaborative tech solutions addressing environmental sustainability. |
-| 🛡️ **Certified Security Awareness** | **CybSafe (CCSA)** | Certified in data protection principles, threat awareness, and secure digital hygiene. |
-| 🎹 **Grade 8 Performance Certification** | **Music (Piano)** | Grade 8 Piano certification; also performer on the traditional Chinese bamboo flute (*Dizi*). |
+| **Best Innovation Award** | **Workday × CS++ Hackathon** | Ranked 1st overall for [**colorvision**](https://github.com/winnieee-tan/colorvision) ([Watch Demo Videos & Deck](https://canva.link/9z9g4qodt1cffcr)). |
+| **People's Choice Award** | **Workday × CS++ Hackathon** | Voted community favorite project across all participating teams. |
+| **Gold Volunteering Award** | **Technological University Dublin** | Awarded for completing **100+ hours** of student mentorship, tutoring, and community support. |
+| **Future Females in Tech** | **Workday** | Selected participant in technical leadership and industry development program. |
+| **Empowering Female Talent** | **TrailblazHER** | Participant in tech acceleration and leadership mentorship initiative. |
+| **Hackathon Finalist** | **Innovate4Sustainability** | Designed collaborative tech solutions addressing environmental sustainability. |
+| **Certified Security Awareness** | **CybSafe (CCSA)** | Certified in data protection principles, threat awareness, and secure digital hygiene. |
+| **Grade 8 Performance Certification** | **Music (Piano)** | Grade 8 Piano certification; also performer on the traditional Chinese bamboo flute (*Dizi*). |
 
 ---
 
-## 🛠️ Technical Skills Matrix
+## Technical Skills Matrix
 
 <table width="100%">
   <tr>
@@ -164,20 +164,20 @@ I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Tech
 
 ---
 
-## 🏛️ Leadership & Campus Engagement
+## Leadership & Campus Engagement
 
-- 🎓 **Student Ambassador** — *Technological University Dublin*
-- 🤝 **Peer Tutor & Peer Mentor** — *TU Dublin*
-- 💼 **Placement Part-Time Officer (2025/2026)** — *TU Dublin*
-- 🏛️ **Student Councillor** — *TU Dublin*
-- 🎪 **Events Representative** — *Computer Science Society (CS++)*
-- 🏸 **City Campus Rep & Mixed Team Player** — *TU Dublin Badminton Club*
-- 🏸 **Student Coach Representative** — *Women Student Coach Academy (WSCA) Ireland*
-- 💃 **First Year Representative** — *TU Dublin Dance Society*
+- **Student Ambassador** — *Technological University Dublin*
+- **Peer Tutor & Peer Mentor** — *TU Dublin*
+- **Placement Part-Time Officer (2025/2026)** — *TU Dublin*
+- **Student Councillor** — *TU Dublin*
+- **Events Representative** — *Computer Science Society (CS++)*
+- **City Campus Rep & Mixed Team Player** — *TU Dublin Badminton Club*
+- **Student Coach Representative** — *Women Student Coach Academy (WSCA) Ireland*
+- **First Year Representative** — *TU Dublin Dance Society*
 
 ---
 
-## 📊 Activity & Statistics
+## Activity & Statistics
 
 <p align="left">
   <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=winnieee-tan&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Winnie's GitHub Stats" height="165" />
