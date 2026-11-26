@@ -1,28 +1,5 @@
 # Hi, I'm Winnie Tan 
 
-<p align="left">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=false&vCenter=true&width=550&lines=Year+2+BSc+Data+Science+%26+AI+%40+TU+Dublin;Aspiring+Software+Engineer+%26+Data+Scientist;Double+Hackathon+Award+Winner+%F0%9F%8F%86;Student+Ambassador+%7C+Peer+Mentor+%7C+Leader" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/winnie-tan-3413183a6" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:wtan2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/badge/TU%20Dublin-BSc%20Data%20Science%20%26%20AI-003366?style=for-the-badge" alt="Degree" />
-  <img src="https://img.shields.io/badge/Location-Dublin%2C%20Ireland-2ea44f?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location" />
-</p>
-
-> *"Driven to design and build accessible software, intelligent data pipelines, and high-impact digital experiences."*
-
----
-
-### Executive Summary
-
 I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Technological University Dublin**, aspiring to build a career as a **Software Engineer** and **Data Scientist**. 
 
 * **Proven Innovation**: Winner of both the **Best Innovation Award** and **People's Choice Award** at the *Workday × CS++ Hackathon* for engineering an assistive colour-deficiency transformation pipeline.
