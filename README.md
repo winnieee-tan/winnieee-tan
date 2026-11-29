@@ -1,6 +1,6 @@
 # Hi, I'm Winnie Tan
 
-I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Technological University Dublin**, interested in software engineering and data science.
+I am a Year 2 **Data Science & Artificial Intelligence (TU850)** undergraduate at **Technological University Dublin**, interested in software engineering and data science.
 
 * **Hackathon Awards**: Winner of both the **Best Innovation Award** and **People's Choice Award** at the *Workday × CS++ Hackathon* for developing an accessibility tool for color vision deficiency.
 * **Academic Background**: Practical foundations across **Python, C, Java, JavaScript, SQLite, pandas, data analysis, and web development**.
