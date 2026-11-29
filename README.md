@@ -1,9 +1,9 @@
 # Hi, I'm Winnie Tan
 
-I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Technological University Dublin**, aspiring to build a career in software engineering and data science.
+I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Technological University Dublin**, interested in software engineering and data science.
 
 * **Hackathon Awards**: Winner of both the **Best Innovation Award** and **People's Choice Award** at the *Workday × CS++ Hackathon* for developing an accessibility tool for color vision deficiency.
-* **Academic Background**: Coursework and practical foundations across **Python, C, Java, JavaScript, SQLite, pandas, data analysis, and web development**.
+* **Academic Background**: Practical foundations across **Python, C, Java, JavaScript, SQLite, pandas, data analysis, and web development**.
 * **Languages**: Fluent across 5 languages (**English, Mandarin, Malay, Cantonese, Hokkien**) with active involvement in student mentorship, tutoring, and campus leadership.
 
 ---
@@ -12,60 +12,38 @@ I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Tech
 
 ### Year 2 (2025/2026)
 
-#### **[Data Centric Programming Assignment — Daily Living Expenses Tracker](https://github.com/winnieee-tan/dcp26_assignment)**
-> *DATA2005 Data Centric Programming core coursework tracking 52 real living expenses of an international student in Dublin.*
-* **Data & Database**: Collected 52 authentic transaction records across 8 features; built an SQLite database (`expenses.db`) with analytical SQL queries (`GROUP BY`, `ORDER BY`, `WHERE`, `SUM`, `AVG`, `COUNT`); generated statistical charts in `pandas` and `matplotlib`.
-* **Interface**: Interactive terminal menu and desktop application allowing users to view records, search by category, calculate summary statistics, view spending charts, and add new expenses.
-* **Tech**: `Python` · `SQLite` · `pandas` · `matplotlib` · `Tkinter`
-
-#### **[Analytics for Decision Making — Laboratory Portfolio](https://github.com/winnieee-tan/analytics-for-decision-making)**
-> *Applied predictive modeling, supervised learning workflows, and statistical evaluation at TU Dublin.*
-* **Key Topics**: Rule-based classification, decision tree induction, train-test splitting (70/30), confusion matrices, feature correlation, and analyzing accuracy trade-offs on imbalanced data.
-* **Tech**: `Orange Data Mining` · `Supervised Learning` · `Decision Trees` · `Exploratory Data Analysis` · `Excel`
-
-#### **Huawei Techarena Hackathon Project**
-> *Systems and algorithms competition organized by Huawei.*
-* **Focus**: Real-world computational efficiency, data structures, and algorithmic optimization.
-* **Tech**: `Python` · `Algorithms` · `Data Structures`
-* *Status*: In progress.
+#### **[dcp26_assignment — Daily Living Expenses Tracker](https://github.com/winnieee-tan/dcp26_assignment)**
+> *DATA2005 Data Centric Programming assignment tracking 52 personal living expenses as an international student in Dublin.*
+* **Data & Storage**: Collected 52 authentic transaction records across 8 columns; loaded into an SQLite database (`expenses.db`) with SQL queries (`GROUP BY`, `ORDER BY`, `WHERE`, `SUM`, `AVG`, `COUNT`).
+* **Analysis & Interface**: Conducted data exploration and generated spending charts with `pandas` and `matplotlib`; built an interactive terminal menu (`daily_expenses_tracker.py`) to search by category, calculate summary statistics, view bar charts, and add new expenses.
+* **Tech**: `Python` · `SQLite` · `pandas` · `matplotlib`
 
 ---
 
 ### Year 1 (Foundations & Hackathon Wins)
 
 #### **[colorvision — Real-Time Colour Accessibility Tool](https://github.com/winnieee-tan/colorvision)**
-> **Workday × CS++ Hackathon — Double Winner: Best Innovation Award & People's Choice Award**
+> **Workday × CS++ Hackathon — Winner: Best Innovation Award & People's Choice Award**
 * **Problem**: Over 300 million people live with color vision deficiency (CVD), impairing data visualization and UI readability.
 * **Solution**: Developed a color transformation tool calibrated for **Protanopia** and **Tritanopia** that recalculates color channels to improve contrast while preserving overall scene context.
-* **Links**: [Watch Demo Videos & View Slide Deck on Canva](https://canva.link/9z9g4qodt1cffcr) · [Explore Repository](https://github.com/winnieee-tan/colorvision)
+* **Links**: [Watch Demo Videos & View Slide Deck on Canva](https://canva.link/9z9g4qodt1cffcr) · [GitHub Repository](https://github.com/winnieee-tan/colorvision)
 * **Tech**: `Python` · `Image Processing` · `Accessible UX`
 
-#### **Web Development 1 — Collaborative Platform (Website)**
-> *Full-stack responsive web application built in collaboration with Aaron and teammates.*
-* **Architecture**: Designed and developed responsive frontend pages with clean semantic markup, flexible grid/flexbox layouts, and dynamic DOM interaction.
-* **Engineering Standards**: Followed Git branching workflows, peer pull requests, and mobile-first responsive design.
-* **Tech**: `HTML5` · `CSS3` · `JavaScript` · `Git & GitHub`
+#### **[sustainable-data-science-ai — Sustainable Computing & AI Ethics](https://github.com/winnieee-tan/sustainable-data-science-ai)**
+> *Academic research project developed for the Sustainable Data Science and AI module at TU Dublin.*
+* **Focus**: Investigated computational carbon accounting, Green AI vs. Red AI paradigms, energy-efficient model training, and data-driven sustainability strategies.
+* **Links**: [View Presentation on Canva](https://canva.link/azvlkl0v8wunxaf) · [GitHub Repository](https://github.com/winnieee-tan/sustainable-data-science-ai)
+* **Tech**: `Data Science Ethics` · `Green Computing` · `Research & Presentation`
 
-#### **Creative Coding & Interactive Visuals**
-* **[week9-godot-lab](https://github.com/winnieee-tan/week9-godot-lab)**: Interactive 2D/3D visual experiments, physics mechanics, and real-time audio wave synthesis using Godot Engine 4 and GDScript.  
-  *`Godot 4` · `GDScript` · `Interactive Systems`*
-* **[cc26](https://github.com/winnieee-tan/cc26)**: Procedural graphics generation, generative art, and algorithmic visual patterns built using Processing and Java.  
-  *`Java` · `Processing`*
+#### **[week9-godot-lab — Godot Engine Creative Coding](https://github.com/winnieee-tan/week9-godot-lab)**
+> *Interactive game engine and creative coding laboratory developed at TU Dublin.*
+* **Focus**: Explored 2D/3D visual systems, kinematics, collision handling, and real-time audio wave synthesis using Godot Engine 4 and GDScript.
+* **Tech**: `Godot 4` · `GDScript` · `Interactive Systems` · `Audio Synthesis`
 
-#### **[Computer Systems — Group Project (Group 4)](https://github.com/winnieee-tan/computer-systems-project)**
-> *Technical study and systems presentation developed for the Computer Systems module at TU Dublin.*
-* **Topics**: Computer architecture, hardware-software abstraction, memory hierarchies (cache latency vs. throughput), and CPU instruction cycles.
-* **Links**: [View Project Presentation on Canva](https://canva.link/y913adhs3te67tx) · [Explore Repository](https://github.com/winnieee-tan/computer-systems-project)
-
-#### **[Sustainable Data Science & AI — Research Project](https://github.com/winnieee-tan/sustainable-data-science-ai)**
-> *Academic research and analytical presentation developed for the Sustainable Data Science and AI module at TU Dublin.*
-* **Topics**: Computational carbon accounting, Green AI vs. Red AI paradigms, energy-efficient model training, and data-driven sustainability.
-* **Links**: [View Project Presentation on Canva](https://canva.link/azvlkl0v8wunxaf) · [Explore Repository](https://github.com/winnieee-tan/sustainable-data-science-ai)
-
-#### **[Communications — Survey Research & Presentation (Group 3)](https://github.com/winnieee-tan/communications-survey-project)**
-> *Empirical research study and technical presentation developed for the Communications module at TU Dublin.*
-* **Topics**: Formulated survey hypotheses, gathered primary user response data using digital forms, conducted quantitative trend analysis, and delivered a structured presentation.
-* **Links**: [View Project Presentation on Canva](https://canva.link/kpmbcqap7k1tezv) · [Explore Repository](https://github.com/winnieee-tan/communications-survey-project)
+#### **[cc26 — Creative Coding Coursework](https://github.com/winnieee-tan/cc26)**
+> *Coursework and labs for Creative Coding at TU Dublin.*
+* **Focus**: Procedural graphics generation, generative art, and algorithmic visual patterns built using Processing and Java.
+* **Tech**: `Java` · `Processing` · `Generative Art`
 
 ---
 
