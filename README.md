@@ -10,7 +10,7 @@ I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Tech
 
 ## Featured Projects
 
-### Year 2 (TU850-2026/27)
+### Year 2 (TU850-26/27)
 
 #### **[dcp26-assignment — Daily Living Expenses Tracker](https://github.com/winnieee-tan/dcp26_assignment)**
 > *DATA2005 Data Centric Programming assignment tracking 52 personal living expenses as an international student in Dublin.*
@@ -20,7 +20,7 @@ I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Tech
 
 ---
 
-### Year 1 (TU850-2025/26)
+### Year 1 (TU850-25/26)
 
 #### **[color-vision — Real-Time Colour Accessibility Tool](https://github.com/winnieee-tan/color-vision)**
 > **Workday × CS++ Hackathon — Winner: Best Innovation Award & People's Choice Award**
