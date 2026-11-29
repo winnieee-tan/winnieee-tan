@@ -12,7 +12,7 @@ I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Tech
 
 ### Year 2 (2025/2026)
 
-#### **[dcp26_assignment — Daily Living Expenses Tracker](https://github.com/winnieee-tan/dcp26_assignment)**
+#### **[dcp26-assignment — Daily Living Expenses Tracker](https://github.com/winnieee-tan/dcp26_assignment)**
 > *DATA2005 Data Centric Programming assignment tracking 52 personal living expenses as an international student in Dublin.*
 * **Data & Storage**: Collected 52 authentic transaction records across 8 columns; loaded into an SQLite database (`expenses.db`) with SQL queries (`GROUP BY`, `ORDER BY`, `WHERE`, `SUM`, `AVG`, `COUNT`).
 * **Analysis & Interface**: Conducted data exploration and generated spending charts with `pandas` and `matplotlib`; built an interactive terminal menu (`daily_expenses_tracker.py`) to search by category, calculate summary statistics, view bar charts, and add new expenses.
