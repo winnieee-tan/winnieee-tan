@@ -22,11 +22,11 @@ I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Tech
 
 ### Year 1 (Foundations & Hackathon Wins)
 
-#### **[colorvision — Real-Time Colour Accessibility Tool](https://github.com/winnieee-tan/colorvision)**
+#### **[color-vision — Real-Time Colour Accessibility Tool](https://github.com/winnieee-tan/color-vision)**
 > **Workday × CS++ Hackathon — Winner: Best Innovation Award & People's Choice Award**
 * **Problem**: Over 300 million people live with color vision deficiency (CVD), impairing data visualization and UI readability.
 * **Solution**: Developed a color transformation tool calibrated for **Protanopia** and **Tritanopia** that recalculates color channels to improve contrast while preserving overall scene context.
-* **Links**: [Watch Demo Videos & View Slide Deck on Canva](https://canva.link/9z9g4qodt1cffcr) · [GitHub Repository](https://github.com/winnieee-tan/colorvision)
+* **Links**: [Watch Demo Videos & View Slide Deck on Canva](https://canva.link/9z9g4qodt1cffcr) · [GitHub Repository](https://github.com/winnieee-tan/color-vision)
 * **Tech**: `Python` · `Image Processing` · `Accessible UX`
 
 #### **[sustainable-data-science-ai — Sustainable Computing & AI Ethics](https://github.com/winnieee-tan/sustainable-data-science-ai)**
@@ -51,7 +51,7 @@ I am a Year 2 **Data Science & Artificial Intelligence** undergraduate at **Tech
 
 | Recognition / Honor | Awarding Body | Notes |
 | :--- | :--- | :--- |
-| Best Innovation Award | Workday × CS++ Hackathon | 1st place for [colorvision](https://github.com/winnieee-tan/colorvision) ([Watch Demo Videos & Deck](https://canva.link/9z9g4qodt1cffcr)) |
+| Best Innovation Award | Workday × CS++ Hackathon | 1st place for [color-vision](https://github.com/winnieee-tan/color-vision) ([Watch Demo Videos & Deck](https://canva.link/9z9g4qodt1cffcr)) |
 | People's Choice Award | Workday × CS++ Hackathon | Voted community favorite project across all participating teams |
 | Gold Volunteering Award | Technological University Dublin | Awarded for completing 100+ hours of student mentorship, tutoring, and community support |
 | Future Females in Tech | Workday | Selected participant in technical leadership and industry development program |
